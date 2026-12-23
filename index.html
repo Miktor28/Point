@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Точка опоры — концепция модульного тактильного продукта для взрослых. Четыре движения для небольшой паузы дома и на работе."
+    />
+    <meta name="theme-color" content="#073e39" />
+    <title>Точка опоры — пауза, которую можно почувствовать</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="#home" aria-label="Точка опоры — на главную">
+        точка опоры
+        <span>●</span>
+      </a>
+      <button
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="navigation"
+        aria-label="Открыть меню"
+      >
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="navigation" aria-label="Основная навигация">
+        <a href="#about">Идея</a>
+        <a href="#modules">Модули</a>
+        <a href="#materials">Материалы</a>
+        <a class="nav-pause" href="#pause">Время для себя ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Модульный тактильный продукт</p>
+          <h1>
+            Пауза,
+            <br />
+            которую можно
+            <br />
+            <em>почувствовать.</em>
+          </h1>
+          <p class="intro">
+            Отложить дела. Почувствовать фактуру.
+            <br />
+            Вернуться к своему ритму.
+          </p>
+          <a class="button" href="#modules">
+            Найти своё движение
+            <span>↗</span>
+          </a>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="work/poster_assets/morning.png"
+            alt="Рука касается рельефного валика на молочной панели с четырьмя тактильными модулями"
+            fetchpriority="high"
+          />
+          <span class="image-label">Меньше спешки. Больше ощущений.</span>
+          <span class="visual-index">01 — 04 / прикосновение</span>
+        </div>
+      </section>
+      <div class="ribbon" aria-hidden="true">
+        <span>Прикоснуться</span>
+        <i>✳</i>
+        <span>Замедлиться</span>
+        <i>✳</i>
+        <span>Почувствовать</span>
+        <i>✳</i>
+        <span>Вернуться к себе</span>
+      </div>
+      <section class="about section" id="about">
+        <div>
+          <p class="eyebrow">01 / Идея</p>
+          <h2>
+            Иногда опора —
+            <br />
+            это простое
+            <br />
+            <em>движение.</em>
+          </h2>
+        </div>
+        <div class="about-copy">
+          <p class="large-copy">
+            Не каждая пауза должна быть ещё одной задачей в списке.
+          </p>
+          <p>
+            «Точка опоры» — концепция настольного продукта для взрослых.
+            Проводить пальцами по рельефу, двигать ползунок, вращать валик или
+            мягко нажимать на поверхность: выбирайте то, что приятно именно вам.
+          </p>
+          <p>
+            Он предлагает ненадолго перенести внимание с экрана на ощущения в
+            руках. Без приложения, уведомлений и обязательного результата.
+          </p>
+          <div class="facts">
+            <div>
+              <strong>4</strong>
+              <span>способа взаимодействия</span>
+            </div>
+            <div>
+              <strong>1</strong>
+              <span>основа для сменных модулей</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="modules section" id="modules">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / Ваше движение</p>
+            <h2>
+              У каждого —
+              <br />
+              <em>свой ритм.</em>
+            </h2>
+          </div>
+          <p>
+            Нет правильного выбора.
+            <br />
+            Есть то, к чему хочется прикоснуться.
+          </p>
+        </div>
+        <div class="module-layout">
+          <div
+            class="module-art"
+            id="module-art"
+            data-module="texture"
+            role="img"
+            aria-label="Рельефная поверхность с мягкими параллельными рёбрами"
+          ></div>
+          <div class="module-content">
+            <div
+              class="module-tabs"
+              role="tablist"
+              aria-label="Тактильные модули"
+            >
+              <button
+                id="tab-texture"
+                role="tab"
+                aria-selected="true"
+                aria-controls="module-panel"
+                data-module="texture"
+              >
+                01 Рельеф
+              </button>
+              <button
+                id="tab-slider"
+                role="tab"
+                aria-selected="false"
+                aria-controls="module-panel"
+                tabindex="-1"
+                data-module="slider"
+              >
+                02 Ползунок
+              </button>
+              <button
+                id="tab-roller"
+                role="tab"
+                aria-selected="false"
+                aria-controls="module-panel"
+                tabindex="-1"
+                data-module="roller"
+              >
+                03 Валик
+              </button>
+              <button
+                id="tab-soft"
+                role="tab"
+                aria-selected="false"
+                aria-controls="module-panel"
+                tabindex="-1"
+                data-module="soft"
+              >
+                04 Упругость
+              </button>
+            </div>
+            <div
+              id="module-panel"
+              role="tabpanel"
+              aria-labelledby="tab-texture"
+              tabindex="0"
+            >
+              <p class="eyebrow" id="module-gesture">Проводить · Исследовать</p>
+              <h3 id="module-title">Почувствовать рельеф</h3>
+              <p id="module-description">
+                Мягкие параллельные рёбра предлагают провести пальцами вдоль
+                поверхности или поперёк неё. Меняйте направление и замечайте
+                разницу ощущений.
+              </p>
+              <div class="module-detail">
+                <span>Материал в концепции</span>
+                <strong id="module-material">Матовый силикон</strong>
+              </div>
+              <p class="module-tip" id="module-tip">
+                Попробуйте медленное движение от одного края к другому. Скорость
+                выбираете вы.
+              </p>
+            </div>
+            <a class="text-link" href="#pause">Попробовать короткую паузу ↗</a>
+          </div>
+        </div>
+        <p class="module-footnote">
+          Модули предполагают общий формат крепления: их можно переставлять и
+          заменять. Конструкция и усилия взаимодействия требуют проверки на
+          физическом прототипе.
+        </p>
+      </section>
+      <section class="materials section" id="materials">
+        <div class="material-photo">
+          <img
+            src="work/poster_assets/moodboard_unified.png"
+            alt="Визуализация продукта рядом с льном, деревом и образцами мягких природных оттенков"
+            loading="lazy"
+          />
+          <span class="photo-credit">
+            Палитра и материалы / концептуальная визуализация
+          </span>
+        </div>
+        <div class="material-copy">
+          <p class="eyebrow">03 / Материальность</p>
+          <h2>
+            Спокойствие
+            <br />
+            в
+            <em>деталях.</em>
+          </h2>
+          <p>
+            Тёплый оттенок дерева. Матовая поверхность. Скруглённые края.
+            Материалы и цвета собраны в сдержанную палитру для домашнего и
+            рабочего пространства.
+          </p>
+          <div class="swatches" aria-label="Цветовая палитра">
+            <span style="--swatch: #e9dfcf" title="Молочный"></span>
+            <span style="--swatch: #9ba98b" title="Шалфейный"></span>
+            <span style="--swatch: #c99e6e" title="Натуральное дерево"></span>
+            <span style="--swatch: #eaa382" title="Персиковый"></span>
+            <span style="--swatch: #073e39" title="Тёмно-зелёный"></span>
+          </div>
+          <dl>
+            <div>
+              <dt>Дерево</dt>
+              <dd>Видимый рисунок волокон и гладкая обработка.</dd>
+            </div>
+            <div>
+              <dt>Силикон</dt>
+              <dd>Рельеф и податливость для разных ощущений.</dd>
+            </div>
+            <div>
+              <dt>Матовый корпус</dt>
+              <dd>Нейтральный фон, который объединяет модули.</dd>
+            </div>
+          </dl>
+          <p class="small-note">
+            Восприятие цвета и фактуры индивидуально. Окончательный выбор
+            материалов — после тестирования образцов.
+          </p>
+        </div>
+      </section>
+      <section class="scenarios section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">04 / Рядом с вами</p>
+            <h2>
+              Место для паузы
+              <br />
+              <em>уже есть.</em>
+            </h2>
+          </div>
+          <p>
+            Дома. За рабочим столом.
+            <br />
+            Между двумя обычными делами.
+          </p>
+        </div>
+        <div class="scenario-grid">
+          <article class="scenario-image">
+            <img
+              src="work/poster_assets/work.png"
+              alt="Тактильная панель на рабочем столе рядом с ноутбуком и чашкой"
+              loading="lazy"
+            />
+            <div>
+              <span>01 / На работе</span>
+              <h3>Между задачами</h3>
+              <p>Отвести взгляд от экрана и дать рукам другое движение.</p>
+            </div>
+          </article>
+          <article class="scenario-image scenario-home">
+            <img
+              src="work/poster_assets/morning.png"
+              alt="Прикосновение к тактильному валику в мягком утреннем свете"
+              loading="lazy"
+            />
+            <div>
+              <span>02 / Дома</span>
+              <h3>В своём темпе</h3>
+              <p>
+                После насыщенного дня или в тихое утро. Выберите удобное место и
+                приятный модуль.
+              </p>
+              <a class="text-link" href="#pause">Оставить минуту себе ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="pause section" id="pause">
+        <div>
+          <p class="eyebrow">05 / Маленький ритуал</p>
+          <h2>
+            Эта минута —
+            <br />
+            <em>для вас.</em>
+          </h2>
+          <p>
+            Устройтесь удобно. Выберите приятную фактуру или любой знакомый
+            предмет. Замечайте ощущения, не стараясь получить определённый
+            результат.
+          </p>
+          <p class="pause-instruction" id="pause-instruction">
+            Можно остановиться в любой момент.
+          </p>
+        </div>
+        <div class="timer-block">
+          <div class="timer-ring">
+            <span id="timer" role="timer" aria-label="Осталось времени">
+              1:00
+            </span>
+            <span>в своём ритме</span>
+          </div>
+          <div class="timer-actions">
+            <button class="button light-button" id="timer-start">
+              Начать паузу
+              <span>↗</span>
+            </button>
+            <button
+              class="timer-reset"
+              id="timer-reset"
+              aria-label="Сбросить таймер"
+            >
+              ↺
+            </button>
+          </div>
+          <p id="timer-status" role="status" aria-live="polite">
+            Без звука и уведомлений.
+          </p>
+        </div>
+      </section>
+      <section class="faq section" id="questions">
+        <div>
+          <p class="eyebrow">Ещё немного о проекте</p>
+          <h2>
+            Простые
+            <br />
+            <em>ответы.</em>
+          </h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Это медицинское устройство?</summary>
+            <p>
+              Нет. Это учебная концепция тактильного продукта для повседневных
+              пауз. Она не предназначена для диагностики или лечения и не
+              заменяет психологическую помощь.
+            </p>
+          </details>
+          <details>
+            <summary>Можно ли пользоваться одним модулем?</summary>
+            <p>
+              Идея сменных кассет позволяет выбирать подходящие взаимодействия.
+              Возможность использования кассеты отдельно от основы нужно
+              проверить на физическом прототипе: важны устойчивость и удобство
+              захвата.
+            </p>
+          </details>
+          <details>
+            <summary>А если фактура мне не подходит?</summary>
+            <p>
+              Выберите другую поверхность или прекратите взаимодействие.
+              Сменность модулей задумана именно для индивидуального выбора;
+              терпеть неприятные ощущения не нужно.
+            </p>
+          </details>
+          <details>
+            <summary>Где можно купить «Точку опоры»?</summary>
+            <p>
+              Сейчас продукт находится на стадии учебного проекта. Здесь
+              показаны концепция и визуализации; продажи и приём заказов пока не
+              предусмотрены.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="closing">
+        <p class="eyebrow">Меньше спешки. Больше себя.</p>
+        <h2>
+          Найдите свою
+          <br />
+          точку опоры
+          <span>.</span>
+        </h2>
+        <a href="#home" class="round-link" aria-label="Вернуться наверх">↑</a>
+      </section>
+    </main>
+    <!-- Футер: контакты, информация о сайте и социальные сети -->
+    <footer class="footer">
+      <div class="footer-row">
+        <div class="footer-col">
+          <h3>Контактные данные</h3>
+          <!-- Замените поля ниже реальными контактами автора проекта. -->
+          <ul>
+            <li>Телефон: будет добавлен</li>
+            <li>Электронная почта: будет добавлена</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>О сайте</h3>
+          <a class="brand" href="#home">
+            точка опоры
+            <span>●</span>
+          </a>
+          <p>
+            Модульный тактильный продукт для взрослых. Пауза, которую можно
+            почувствовать.
+          </p>
+          <p class="footer-note">
+            Учебная концепция. Продукт находится на стадии разработки.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Соцсети</h3>
+          <p>Следите за развитием «Точки опоры».</p>
+          <!-- Добавьте ссылки на реальные страницы проекта перед публикацией. -->
+          <div class="footer-socials" aria-label="Социальные сети проекта">
+            <span>ВКонтакте</span>
+            <span>Telegram</span>
+          </div>
+          <p class="footer-note">Ссылки на страницы проекта будут добавлены.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 · Точка опоры · Учебный проект</p>
+        <a href="#home">
+          Наверх
+          <span aria-hidden="true">↑</span>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
